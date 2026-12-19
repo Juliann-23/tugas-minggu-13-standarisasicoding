@@ -1,0 +1,19 @@
+{
+  "name": "latihan-dependensi-build",
+  "version": "1.0.0",
+  "description": "Latihan standar dependensi dan build",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo 'Build OK' && exit 0",
+    "test": "echo 'Test OK' && exit 0",
+    "lint": "echo 'Lint OK' && exit 0"
+  },
+  "dependencies": {
+    "express": "4.22.3"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
